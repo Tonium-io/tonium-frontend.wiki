@@ -44,7 +44,7 @@ Sample of data
 ```
 
 # Implementation
-On collection (smart contract) method called "getTokenURI". It will return URL to json file with metadata
+On collection (smart contract) method called "getTokenURI". It will return URL to json file with metadata. 
 
 ## URL presentation
 
@@ -75,12 +75,21 @@ We implemented three options to store images
 
 ### Store on server  (absolute urls)
 
-// TODO add more info here
+Upload files happened on endpoint
+/files/:collectionId/:tokenId?
+Endpoint going to return file url
+
+File schema then will started by  "https://"
 
 ### IPFS store 
 
-// TODO add more info here
+Use ipfs upload 
+File schema then will started by  "ipft://"
+
 
 ### Store on blockchain
 
-// TODO add more info here
+Use method addBytes(tokenId,data)
+
+File schema then will started by  "toniumTonFile://{collectonID}/{tokenID}"
+
